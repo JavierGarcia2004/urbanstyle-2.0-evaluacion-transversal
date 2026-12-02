@@ -1,0 +1,28 @@
+# Entorno y secretos
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Datos generados en tiempo de ejecución
+data/memoria.json
+data/solicitudes.json
+data/plan_actual.json
+
+# Salidas locales de Streamlit
+.streamlit/secrets.toml
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

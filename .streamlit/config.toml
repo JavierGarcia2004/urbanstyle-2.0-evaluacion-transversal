@@ -1,0 +1,14 @@
+# Tema claro fijo para que la demo se vea igual en cualquier equipo,
+# aunque el navegador o el sistema operativo estén en modo oscuro.
+[theme]
+base = "light"
+primaryColor = "#075e54"
+backgroundColor = "#efeae2"
+secondaryBackgroundColor = "#f7f5f1"
+textColor = "#111b21"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#f7f5f1"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#111b21"
